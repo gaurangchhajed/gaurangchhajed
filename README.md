@@ -1,34 +1,65 @@
-<a href="https://resume.samvara.in"><img src="assets/banner.png" alt="Gaurang Chhajed. Strategy and operations, Mumbai. Shown in a 3D model of his office." width="100%"></a>
+<a href="https://resume.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.png">
+  <img src="assets/cover-light.png" alt="Gaurang Chhajed. Strategy and operations, Mumbai. I like the messy middle of a business, the part nobody owns yet." width="100%">
+</picture>
+</a>
 
-I work in strategy and operations, in the messy middle of a business: the part nobody owns yet. I size a problem first, go and ask the people living it, then build the fix and run it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hbuilt-dark.png">
+  <img src="assets/hbuilt-light.png" alt="Things I built. Three tools I built and put live myself, all free to try." width="100%">
+</picture>
 
-Lately that includes small tools that I design, build with AI coding tools, and run myself.
+<a href="https://tidy.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tidy-dark.png">
+  <img src="assets/tidy-light.png" alt="Tidy Rules for Gmail, tidy.samvara.in: Gmail that tidies itself every night, by rules you set. It runs inside your own Google account, shows a preview before anything moves, and can undo a clean-up for 30 days." width="100%">
+</picture>
+</a>
 
-### Things I've built
+<a href="https://cv.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cv-dark.png">
+  <img src="assets/cv-light.png" alt="Soundtrack, cv.samvara.in: turns a resume into one link an employer reads in a minute, with a song you pick and a line on why. Free for job seekers." width="100%">
+</picture>
+</a>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://tidy.samvara.in"><img src="assets/tidy.png" alt="Tidy Rules for Gmail homepage"></a>
-<br><b><a href="https://tidy.samvara.in">Tidy Rules for Gmail</a></b>
-<br>Your Gmail, tidy every night. Simple rules clear out old promotions, newsletters and alerts while you sleep, inside your own Google account.
-<br><sub>Google Apps Script · Free to start</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://cv.samvara.in"><img src="assets/soundtrack.png" alt="Soundtrack homepage"></a>
-<br><b><a href="https://cv.samvara.in">Soundtrack</a></b>
-<br>The soundtrack to your resume. One link with your resume, how you work, a song and a short hello. One minute to read.
-<br><sub>Cloudflare Pages and D1 · Free for job seekers</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://listen.samvara.in"><img src="assets/listen.png" alt="Listen together homepage"></a>
-<br><b><a href="https://listen.samvara.in">Listen together</a></b>
-<br>One screen, everyone in their own headphones. Plays one laptop's sound to each pair of headphones and phone in the room, at its own volume.
-<br><sub>WebRTC · Free</sub>
-</td>
-</tr>
-</table>
+<a href="https://listen.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/listen-dark.png">
+  <img src="assets/listen-light.png" alt="Listen together, listen.samvara.in: plays one laptop's sound, and its video, on everyone's phones in the room, in their own headphones." width="100%">
+</picture>
+</a>
 
-### More about me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hhow-dark.png">
+  <img src="assets/hhow-light.png" alt="How I work. The same three steps are on my office whiteboard." width="100%">
+</picture>
 
-<a href="https://resume.samvara.in">Walk into my office</a>, a 3D resume · <a href="https://www.linkedin.com/in/gaurangchhajed">LinkedIn</a> · <a href="https://x.com/gaurangchhajed">X</a>
+<a href="https://resume.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.png">
+  <img src="assets/how-light.png" alt="1, Size the market: 10+ M&A mandates. 2, Knock on the doors: 50+ interviews, 20+ distributors. 3, Build the system: a rebuild live in 13 weeks." width="100%">
+</picture>
+</a>
+
+<p align="center">
+<a href="https://resume.samvara.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boffice-dark.png">
+  <img src="assets/boffice-light.png" alt="Walk into my office, a 3D resume" height="46">
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/gaurangchhajed">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blinkedin-dark.png">
+  <img src="assets/blinkedin-light.png" alt="LinkedIn" height="46">
+</picture>
+</a>
+<a href="https://x.com/gaurangchhajed">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bx-dark.png">
+  <img src="assets/bx-light.png" alt="X, @gaurangchhajed" height="46">
+</picture>
+</a>
+</p>
